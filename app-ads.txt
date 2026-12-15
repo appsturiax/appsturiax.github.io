@@ -161,3 +161,6 @@ xandr.com, 17779, RESELLER
 xandr.com, 7353, RESELLER
 zetaglobal.net, 525, RESELLER
 zmaticoo.com, 5135195, RESELLER
+
+# Magnite (puja de AdMob, solicitud enviada el 15-12-2026)
+rubiconproject.com, 22884, DIRECT, 0bfd66d529a55807
