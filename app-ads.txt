@@ -174,3 +174,6 @@ sharethrough.com, 4194, RESELLER, 060d053dcf45cbf3
 # Liftoff Monetize (puja de AdMob, cuenta creada el 30-12-2026)
 vungle.com, 6b344df27a899029d7919fe1, DIRECT, c107d686becd2d77
 liftoff.ai, 6b344df27a899029d7919fe1, DIRECT, c107d686becd2d77
+
+# Meta Audience Network (puja de AdMob, cuenta creada el 31-12-2026)
+facebook.com, 1647191890430333, DIRECT, c3e20eee3f780d68
